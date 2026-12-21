@@ -1,0 +1,13 @@
+{
+  "package": "@holdfastdev/plugin-holdfast",
+  "repository": "github:HoldFastDev/plugin-holdfast",
+  "kind": "plugin",
+  "description": "A wallet for elizaOS agents whose every transaction is checked against the owner's rules before signing: payments to strangers refused, big ones held for the owner.",
+  "tags": [
+    "wallet",
+    "security",
+    "evm",
+    "firewall",
+    "payments"
+  ]
+}
